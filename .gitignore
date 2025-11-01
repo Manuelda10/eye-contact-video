@@ -1,0 +1,25 @@
+# Credenciales / artefactos
+.env
+
+# Videos y audio pesados
+*.mp4
+*.mov
+*.m4v
+*.aac
+*.wav
+
+# Entornos / IDE
+.venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+.idea/
+.vscode/
+
+# Cliente NVIDIA clonado en runtime
+vendor/
+!vendor/.gitkeep  # (opcional: deja este para mantener la carpeta vacía en el repo)
+
+# Logs temporales
+*.log
